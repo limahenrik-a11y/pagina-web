@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundo dos Animes</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+    animation:fadeIn 1.5s ease;
+}
+
+header h1{
+    font-size:4rem;
+    color:#38bdf8;
+    text-shadow:0 0 15px #38bdf8;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    width:300px;
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    cursor:pointer;
+    animation:slideUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 0 25px rgba(56,189,248,.8);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+button{
+    display:block;
+    margin:40px auto;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#38bdf8;
+    color:#fff;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+#mensagem{
+    text-align:center;
+    font-size:1.3rem;
+    margin-bottom:50px;
+    opacity:0;
+    transition:0.5s;
+}
+
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌟 Mundo dos Animes</h1>
+    <p>Explore histórias épicas, personagens incríveis e aventuras inesquecíveis.</p>
+</header>
+
+<section class="cards">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800" alt="Anime">
+        <div class="card-content">
+            <h2>Aventura</h2>
+            <p>Descubra mundos fantásticos cheios de desafios e heróis lendários.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800" alt="Anime">
+        <div class="card-content">
+            <h2>Ação</h2>
+            <p>Batalhas épicas, poderes especiais e muita emoção.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800" alt="Anime">
+        <div class="card-content">
+            <h2>Fantasia</h2>
+            <p>Magia, criaturas místicas e jornadas inesquecíveis.</p>
+        </div>
+    </div>
+
+</section>
+
+<button onclick="mostrarMensagem()">
+    Clique para uma mensagem otaku 🎌
+</button>
+
+<div id="mensagem"></div>
+
+<script>
+function mostrarMensagem(){
+    const msg = document.getElementById("mensagem");
+    msg.innerHTML = "✨ Nunca desista dos seus sonhos! Todo protagonista começa como um iniciante.";
+    msg.style.opacity = "1";
+}
+</script>
+
+</body>
+</html>
